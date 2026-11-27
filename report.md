@@ -136,6 +136,10 @@ Some of the tests live in `Model` package to test board generation, board valida
 
 **Coverage**: All the tests only cover board model and saving/loading valid/unvalid games. They don't cover behaviors during the game such as users enter invalid numbers or the algorithm to recognize correctly solved board.
 
+### Test run success
+
+![Test run success](pics/test_run_success.png)
+
 ### One additional JUnit test
 
 I chose to test the behavior of `clearSudokuFieldsFromSudokuBoardBasedOnDifficulty()` function in `DifficultyEnum` class to see if it properly removes the correct number of cell values when generating new board for easy mode.
